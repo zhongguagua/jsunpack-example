@@ -1,6 +1,6 @@
 # jsunpack - JavaScript 反编译示例
 
-本仓库展示了 [jsunpack](https://www.jsunpack.tech/)  对一个 **Three.js + Vue 2 塔防游戏** webpack 打包产物的反编译效果。原始项目经 webpack 构建后产出一个单文件 `app.04414ea9.js`（约 2MB），jsunpack 将其还原为完整的、可读的项目源码结构。
+本仓库展示了 [jsunpack](https://www.jsunpack.tech/)  对一个 **Three.js + Vue 2 塔防游戏** webpack 打包产物的反编译效果。原始项目经 webpack 构建后产出一个单文件 `app.04414ea9.js`，jsunpack 将其还原为完整的、可读的项目源码结构。
 
 ## 项目体验
 https://bastion-3d-threejs.vercel.app/
