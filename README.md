@@ -1,6 +1,6 @@
 # jsunpack - JavaScript Decompilation Example
 
-This repository demonstrates the decompilation results of [jsunpack](https://github.com/AabyssZGG/jsunpack) on a **Three.js + Vue 2 tower defense game** webpack bundle. The original project was built with webpack into a single file `app.04414ea9.js` (~2MB), which jsunpack restored to a complete, readable project source structure.
+This repository demonstrates the decompilation results of [jsunpack](https://www.jsunpack.tech/) on a **Three.js + Vue 2 tower defense game** webpack bundle. The original project was built with webpack into a single file `app.04414ea9.js` , which jsunpack restored to a complete, readable project source structure.
 
 ## Live Demo
 https://bastion-3d-threejs.vercel.app/
